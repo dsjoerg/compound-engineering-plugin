@@ -155,7 +155,7 @@ Agents are specialized subagents invoked by skills — you typically don't call 
 | `ce-issue-intelligence-analyst` | Analyze GitHub issues to surface recurring themes and pain patterns |
 | `ce-learnings-researcher` | Search institutional learnings for relevant past solutions |
 | `ce-repo-research-analyst` | Research repository structure and conventions |
-| `session-historian` | Search prior Claude Code, Codex, and Cursor sessions for related investigation context |
+| `ce-session-historian` | Search prior Claude Code, Codex, and Cursor sessions for related investigation context |
 | `ce-slack-researcher` | Search Slack for organizational context relevant to the current task |
 
 ### Design
